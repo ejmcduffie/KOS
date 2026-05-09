@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@layer base {
+  @import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;700;900&display=swap');
+
+  :root {
+    --gray-900: #111827;
+    --gray-800: #1f2937;
+    --gray-700: #374151;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--gray-900);
+    color: white;
+    font-family: 'Inter', sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6, .font-black {
+    font-family: 'Archivo Black', sans-serif;
+  }
+}
