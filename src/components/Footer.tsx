@@ -6,7 +6,7 @@ export function Footer() {
       <div className="grid grid-cols-1 md:grid-cols-4 gap-12 border-t-8 border-white pt-12">
         
         <div className="col-span-1 md:col-span-1">
-          <img src="/demo/king-of-soul-food/images/LOGO.png" alt="King of Soulfood logo" className="w-32 h-auto mb-6" />
+          <img src="/demo/king-of-soulfood/images/LOGO.png" alt="King of Soulfood logo" className="w-32 h-auto mb-6" />
           <p className="font-bold text-xs uppercase tracking-widest text-zinc-400">
             &copy; {new Date().getFullYear()} King of Soulfood.<br/>All rights reserved.
           </p>

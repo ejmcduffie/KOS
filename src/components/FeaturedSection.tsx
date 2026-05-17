@@ -37,7 +37,7 @@ export function FeaturedSection() {
         className="relative order-1 md:order-2"
       >
         <img 
-          src="/demo/king-of-soul-food/images/holla_bowl_featured.png" 
+          src="/demo/king-of-soulfood/images/holla_bowl_featured.png" 
           alt="$5 Holla Bowl" 
           className="w-full h-auto object-cover rounded-sm grayscale-[20%] hover:grayscale-0 transition-all duration-500 shadow-2xl"
         />
